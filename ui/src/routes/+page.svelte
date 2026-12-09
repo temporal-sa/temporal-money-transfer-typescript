@@ -15,7 +15,7 @@
 	}
 
 	let fromAccount = "Checking";
-	let toAccount = "";
+	let toAccount = "Justine Morris";
 	let amount = 1;
 	let transferSubmitted = false;
 	let scheduleTransferSubmitted = false;
